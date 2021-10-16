@@ -1,0 +1,17 @@
+//**Welcome to the EatingAnimation wiki!**//
+
+This extremely small wiki is mostly dedicated to guiding you how to change the textures of this mod.
+
+**There's two ways to go by this.**
+* Either, you can get the textures from opening up the .jar file of EatingAnimation using a tool like 7-Zip, and grabbing the textures from `eating-animation-1.2.jar\assets\eatinganimationid\textures\item\`. Then, you can edit them however you want.
+
+* An alternative approach is creating the textures yourself in an separate photo editing/drawing app in a 16x16 ratio. 
+If you go by this approach, you need to name your textures exactly the same as the textures described. [I created a Paste.ee page that lists all filenames.](https://paste.ee/p/HeHHR)
+
+**This is probably the least complicated part of it all.**
+
+* At its root, a resourcepack should have 2 files (pack.png, the icon of your resourcepack, pack.mcmeta the info about your resourcepack) and 1 folder: assets.
+
+* Normally, for standard Minecraft textures, you would put textures into assets/minecraft/textures, but that's not how mod textures are implemented.
+
+// Creator: https://github.com/tort-oise //
