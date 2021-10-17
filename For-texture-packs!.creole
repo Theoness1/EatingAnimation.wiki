@@ -14,4 +14,17 @@ If you go by this approach, you need to name your textures exactly the same as t
 
 * Normally, for standard Minecraft textures, you would put textures into assets/minecraft/textures, but that's not how mod textures are implemented.
 
+* For this to work, create a folder named eatinganimationid in your assets folder.
+ 
+* In that folder, create a folder named textures. In that folder, create a folder named item.
+
+* Your folder hierarchy should then look like assets\eatinganimationid\textures\item.
+
+* You can then put your modified textures in the item folder.
+* It also seems common for people to do this, so just to mention: do NOT put every texture into item unless you have modified it. It will take up a lot of unnecessary space for these unmodified textures that are not being used.
+
+* When you're done, go back to root, and zip together the assets folder, pack.png, and pack.mcmeta into a .zip file using Deflate. 
+
+* This option can be easily selected in 7-Zip, again, a tool I recommend. I find [these](https://i.imgur.com/e9m37fG.png) settings to be great for making Minecraft .zip files using 7-Zip
+
 // Creator: https://github.com/tort-oise //
