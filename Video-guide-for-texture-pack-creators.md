@@ -1,0 +1,1 @@
+[How to animate your resource pack for Eating Animation Mod!](https://www.youtube.com/watch?v=VB-fj2ITVYQ)
